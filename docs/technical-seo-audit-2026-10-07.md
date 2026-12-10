@@ -54,7 +54,7 @@ A small static HTML/CSS/JavaScript site served by Netlify behind Cloudflare. No 
 ## One-time owner actions in Google Search Console
 
 1. Use the Domain property for destiny-tales.ru; if not verified, add Google's supplied DNS TXT record in the actual DNS account.
-2. After deployment, submit `https://destiny-tales.ru/sitemap.xml`.
+2. After deployment, submit `https://destiny-tales.com/sitemap.xml`.
 3. Inspect both story URLs, RU library and RU/VI book URLs. Run the live test, inspect rendered HTML, HTTP/indexing status, robots/noindex and Google's selected canonical. Request indexing for the new text page and changed key pages once.
 4. Inspect the already-linked RU/VI book PDFs if full-book discovery is desired; confirm they are not blocked by response headers.
 5. Verify HTTP/www host redirection and HTTPS canonical consistency; changes at Cloudflare/Netlify require their actual configuration, not speculative repository rewrites.

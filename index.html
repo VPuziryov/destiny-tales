@@ -13,7 +13,7 @@
 
       // если язык уже выбран — используем его
       if (['ru', 'en', 'vn'].includes(savedLang)) {
-        location.replace('/' + savedLang + '/');
+        location.replace('/' + savedLang + '/' + location.search + location.hash);
         return;
       }
 
@@ -24,13 +24,13 @@
 
       for (let i = 0; i < ruLangs.length; i++) {
         if (lang.startsWith(ruLangs[i])) {
-          location.replace('/ru/');
+          location.replace('/ru/' + location.search + location.hash);
           return;
         }
       }
 
       // всё остальное → EN
-      location.replace('/en/');
+      location.replace('/en/' + location.search + location.hash);
 
     })();
   </script>
