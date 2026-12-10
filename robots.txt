@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://destiny-tales.ru/sitemap.xml
+Sitemap: https://destiny-tales.com/sitemap.xml
