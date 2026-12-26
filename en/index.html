@@ -20,30 +20,44 @@ fbq('track', 'PageView');
 
 <meta charset="UTF-8">
 
-<title>Destiny Tales — when a choice changes everything</title>
+<title>Destiny Tales — Books by Vitaly Puziryov on Choice, Asia and Love</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Books and stories about memory and consequences. Without explanations. Without rush.">
+<meta name="description" content="A literary project by Vitaly Puziryov: “Asia. Women” — short prose and memoir fragments from Southeast Asia, “Fragments of an Unlived Fate”, “12 letters that hold”. Books assembled from lived experience.">
 
 <link rel="canonical" href="https://destiny-tales.com/en/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://destiny-tales.com/en/">
-<meta property="og:title" content="Destiny Tales — when a choice changes everything">
-<meta property="og:description" content="Books and stories about memory and consequences. Without explanations. Without rush.">
+<meta property="og:title" content="Destiny Tales — Books by Vitaly Puziryov on Choice, Asia and Love">
+<meta property="og:description" content="A literary project by Vitaly Puziryov: “Asia. Women” — short prose and memoir fragments from Southeast Asia, “Fragments of an Unlived Fate”, “12 letters that hold”. Books assembled from lived experience.">
 <meta property="og:image" content="https://destiny-tales.com/assets/img/og/threshold_shadow_passage-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Destiny Tales — when a choice changes everything">
-<meta name="twitter:description" content="Books and stories about memory and consequences. Without explanations. Without rush.">
+<meta name="twitter:title" content="Destiny Tales — Books by Vitaly Puziryov on Choice, Asia and Love">
+<meta name="twitter:description" content="A literary project by Vitaly Puziryov: “Asia. Women” — short prose and memoir fragments from Southeast Asia, “Fragments of an Unlived Fate”, “12 letters that hold”. Books assembled from lived experience.">
 <meta name="twitter:image" content="https://destiny-tales.com/assets/img/og/threshold_shadow_passage-og.jpg">
 
 <link rel="stylesheet" href="/assets/css/base.css">
 
-<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/">
+<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/"><link rel="alternate" hreflang="x-default" href="https://destiny-tales.com/en/">
+
 <link rel="alternate" hreflang="en" href="https://destiny-tales.com/en/">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDV7LF2B6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDV7LF2B6E');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a || !a.href) return;
+    if (a.href.indexOf('buy.stripe.com') !== -1) gtag('event','begin_checkout',{link_url:a.href});
+    else if (/\.pdf($|\?)/i.test(a.href)) gtag('event','file_download',{link_url:a.href});
+  });
+</script>
 </head>
 
 <body>
@@ -61,7 +75,8 @@ src="https://www.facebook.com/tr?id=2268054160345157&ev=PageView&noscript=1"/>
 
 <p class="home-lead">
 Some books appear not because someone decided to write them.
-They appear because something has already happened — and silence is no longer possible.
+They appear because something has already happened — and silence is no longer possible.<br>
+If you do not write the book, the book will rewrite you.
 </p>
 
 <a href="/en/library.html" class="library-preview home-library-preview">
@@ -77,11 +92,26 @@ With no attempt to rewrite the past.<br>
 No desire to appear better than things really were.
 </p>
 
+</section>
+
+<section class="home-note">
+<h2>Books</h2>
+<p><a href="/en/library.html"><strong>Asia. Women</strong></a> — short prose, memoir fragments from Southeast Asia.<br>
+Notes on closeness, loneliness and gratitude. About a man who lived in Southeast Asia and could once have stayed there. The book is open in full in Russian and Vietnamese; the English edition is in the library.<br>
+<a href="/en/library.html">The complete book</a> · <a href="/ru/asia-women.html">Читать по-русски</a></p>
+<p><strong>Fragments of an Unlived Fate</strong><br>
+Three stories about three relationships, each of which could have become the main one in a life. One of them lies here in full, free to read in Russian.<br>
+<a href="/ru/samaya-prekrasnaya-skazka.html">Read the tale</a> · <a href="/en/library.html">The complete book</a></p>
+<p><a href="/en/12-letters.html"><strong>12 letters that hold</strong></a><br>
+Letters to read when you do not want to talk. No advice, no consolation — just words that hold.<br>
+<a href="/en/12-letters.html">Open the letters</a></p>
+<h2>About the author</h2>
+<p>Vitaly Puziryov — more than thirty-five years underwater, over five thousand dives, a scuba diving instructor trainer. He lived in Vietnam for two and a half years, drove through the jungle in orange jeeps, then returned to Latvia. His life is now arranged around his two children. And the books are what remains of the roads that never came together, and of those that came together differently than expected.<br>
+<a href="/en/author.html">Author page</a></p>
 <p>
 Some things are not read right away.<br>
 We simply return to them.
 </p>
-
 </section>
 
 </main>
@@ -94,5 +124,6 @@ We simply return to them.
 
 <script src="/assets/js/main.js" defer></script>
 
+<script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('dt_lang',a.dataset.lang)}catch(_){}})});</script>
 </body>
 </html>

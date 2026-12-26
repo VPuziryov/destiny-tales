@@ -105,6 +105,19 @@ color: #8E939A;
 text-decoration: none;
 }
 </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDV7LF2B6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDV7LF2B6E');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a || !a.href) return;
+    if (a.href.indexOf('buy.stripe.com') !== -1) gtag('event','begin_checkout',{link_url:a.href});
+    else if (/\.pdf($|\?)/i.test(a.href)) gtag('event','file_download',{link_url:a.href});
+  });
+</script>
 </head>
 
 <body>

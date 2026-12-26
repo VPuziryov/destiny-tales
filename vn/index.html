@@ -19,17 +19,17 @@ fbq('track', 'PageView');
 <!-- End Meta Pixel Code -->
 
 <meta charset="UTF-8">
-<title>AZIYA. PHỤ NỮ — Vitaly Puziryov | Destiny Tales</title>
+<title>AZIYA. PHỤ NỮ — Vitaly Puziryov | Văn xuôi ngắn, đọc miễn phí</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="“Tôi chưa bao giờ quên bạn.” Một cuốn sách của Vitaly Puziryov về phụ nữ, châu Á và những điều chỉ trở nên rõ ràng sau nhiều năm.">
+<meta name="description" content="AZIYA. PHỤ NỮ của Vitaly Puziryov — những ghi chép về sự gần gũi, cô đơn và lòng biết ơn ở Đông Nam Á. Đọc toàn bộ miễn phí, tải PDF.">
 
 <link rel="canonical" href="https://destiny-tales.com/vn/">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://destiny-tales.com/vn/">
-<meta property="og:title" content="AZIYA. PHỤ NỮ — Vitaly Puziryov">
-<meta property="og:description" content="“Tôi chưa bao giờ quên bạn.” Một người đàn ông phương Tây viết về phụ nữ, châu Á và những điều chỉ trở nên rõ ràng sau nhiều năm.">
+<meta property="og:title" content="AZIYA. PHỤ NỮ — Vitaly Puziryov | Văn xuôi ngắn, đọc miễn phí">
+<meta property="og:description" content="AZIYA. PHỤ NỮ của Vitaly Puziryov — những ghi chép về sự gần gũi, cô đơn và lòng biết ơn ở Đông Nam Á. Đọc toàn bộ miễn phí, tải PDF.">
 <meta property="og:image" content="https://destiny-tales.com/assets/img/og/asia-phu-nu-vn-og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,8 +37,8 @@ fbq('track', 'PageView');
 <meta property="og:locale" content="vi_VN">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AZIYA. PHỤ NỮ — Vitaly Puziryov">
-<meta name="twitter:description" content="“Tôi chưa bao giờ quên bạn.” Một người đàn ông phương Tây viết về phụ nữ, châu Á và những điều chỉ trở nên rõ ràng sau nhiều năm.">
+<meta name="twitter:title" content="AZIYA. PHỤ NỮ — Vitaly Puziryov | Văn xuôi ngắn, đọc miễn phí">
+<meta name="twitter:description" content="AZIYA. PHỤ NỮ của Vitaly Puziryov — những ghi chép về sự gần gũi, cô đơn và lòng biết ơn ở Đông Nam Á. Đọc toàn bộ miễn phí, tải PDF.">
 <meta name="twitter:image" content="https://destiny-tales.com/assets/img/og/asia-phu-nu-vn-og.jpg">
 
 <link rel="stylesheet" href="/assets/css/base.css">
@@ -187,7 +187,8 @@ fbq('track', 'PageView');
 }
 </style>
 
-<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/asia-women.html">
+<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/asia-women.html"><link rel="alternate" hreflang="x-default" href="https://destiny-tales.com/ru/asia-women.html">
+
 <link rel="alternate" hreflang="vi" href="https://destiny-tales.com/vn/">
 <script type="application/ld+json">
 {
@@ -202,6 +203,19 @@ fbq('track', 'PageView');
   },
   "url": "https://destiny-tales.com/vn/"
 }
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDV7LF2B6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDV7LF2B6E');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a || !a.href) return;
+    if (a.href.indexOf('buy.stripe.com') !== -1) gtag('event','begin_checkout',{link_url:a.href});
+    else if (/\.pdf($|\?)/i.test(a.href)) gtag('event','file_download',{link_url:a.href});
+  });
 </script>
 </head>
 

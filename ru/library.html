@@ -21,7 +21,7 @@ fbq('track', 'PageView');
 <!-- End Meta Pixel Code -->
 
 <meta charset="UTF-8">
-<title>Библиотека — Destiny Tales</title>
+<title>Библиотека — книги Виталия Пузырёва | Destiny Tales</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <link rel="stylesheet" href="/assets/css/base.css">
@@ -83,15 +83,29 @@ fbq('track', 'PageView');
 }
 </style>
 
-<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/library.html">
+<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/library.html"><link rel="alternate" hreflang="x-default" href="https://destiny-tales.com/en/library.html">
+
 <link rel="alternate" hreflang="en" href="https://destiny-tales.com/en/library.html">
-<meta name="description" content="Книги и рассказы Виталия Пузырёва: «Осколки Несложившейся Судьбы», «Азия. Женщины» и свободное чтение отдельных историй.">
+<meta name="description" content="Книги Виталия Пузырёва: «Азия. Женщины» — читать полностью бесплатно, «Осколки Несложившейся Судьбы» и «Самая прекрасная сказка о настоящей любви», «12 писем, которые держат».">
 <link rel="canonical" href="https://destiny-tales.com/ru/library.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Библиотека — Destiny Tales">
-<meta property="og:description" content="Книги и рассказы Виталия Пузырёва. Некоторые можно открыть прямо здесь.">
+<meta property="og:title" content="Библиотека — книги Виталия Пузырёва | Destiny Tales">
+<meta property="og:description" content="Книги Виталия Пузырёва: «Азия. Женщины» — читать полностью бесплатно, «Осколки Несложившейся Судьбы» и «Самая прекрасная сказка о настоящей любви», «12 писем, которые держат».">
 <meta property="og:url" content="https://destiny-tales.com/ru/library.html">
 <meta property="og:image" content="https://destiny-tales.com/assets/img/og/threshold_shadow_passage-og.jpg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDV7LF2B6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDV7LF2B6E');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a || !a.href) return;
+    if (a.href.indexOf('buy.stripe.com') !== -1) gtag('event','begin_checkout',{link_url:a.href});
+    else if (/\.pdf($|\?)/i.test(a.href)) gtag('event','file_download',{link_url:a.href});
+  });
+</script>
 </head>
 
 <body>
@@ -110,23 +124,6 @@ src="https://www.facebook.com/tr?id=2268054160345157&ev=PageView&noscript=1"/>
 
 <div class="bookshelf">
 
-<article class="book-row" id="oskolki">
-<div class="book-cover-wrap">
-<img src="/assets/img/books/oskolki-cover.jpg" class="book-cover" alt="Осколки Несложившейся Судьбы">
-</div>
-<div class="book-info">
-<h2>Осколки Несложившейся Судьбы</h2>
-<p class="book-summary">Три истории о моментах, после которых жизнь могла сложиться иначе. Без попытки исправить прошлое — только то, что осталось.</p>
-
-<div class="reading-entry">
-<span class="reading-label">СВОБОДНОЕ ЧТЕНИЕ</span>
-<a href="/ru/samaya-prekrasnaya-skazka.html" class="story-link">«Самая прекрасная сказка о настоящей любви» →</a>
-</div>
-
-<a class="book-link" data-checkout="oskolki" href="https://buy.stripe.com/bJeaEWdGs91lcWqfgH6Na0b" target="_blank" rel="noopener">Вся книга →</a>
-</div>
-</article>
-
 <article class="book-row" id="asia-women">
   <div class="book-cover-wrap">
     <img src="/assets/img/books/women-cover.jpg" class="book-cover" alt="Азия. Женщины">
@@ -136,7 +133,7 @@ src="https://www.facebook.com/tr?id=2268054160345157&ev=PageView&noscript=1"/>
     <h2>Азия. Женщины</h2>
 
     <p class="book-summary">
-      Азия как место, где привычные роли становятся легче — а человек неожиданно остаётся перед собственным отражением.
+      Азия как место, где привычные роли становятся легче — а человек неожиданно остаётся перед собственным отражением. Книга о близости и одиночестве, о женщинах, которые встретились на дороге, и о жизни, в которой однажды можно было остаться.
     </p>
 
     <p class="book-open-note">КНИГА ОТКРЫТА ПОЛНОСТЬЮ</p>
@@ -144,12 +141,33 @@ src="https://www.facebook.com/tr?id=2268054160345157&ev=PageView&noscript=1"/>
     <a class="book-read-button" href="/ru/asia-women.html">
       ЧИТАТЬ КНИГУ <span aria-hidden="true">→</span>
     </a>
+    <p class="book-summary"><a href="/assets/pdf/asia-women-ru.pdf" download>Скачать PDF</a> · <a href="/vn/">Вьетнамское издание</a> · <a href="/en/library.html">English edition</a></p>
   </div>
+</article>
+
+<article class="book-row" id="oskolki">
+<div class="book-cover-wrap">
+<img src="/assets/img/books/oskolki-cover.jpg" class="book-cover" alt="Осколки Несложившейся Судьбы">
+</div>
+<div class="book-info">
+<h2>Осколки Несложившейся Судьбы</h2>
+<p class="book-summary">Три истории о моментах, после которых жизнь могла сложиться иначе. Без попытки исправить прошлое — только то, что осталось. «Улыбка бездны», «В стране кактусов и агав» и «Самая прекрасная сказка о настоящей любви» — три отношения, каждые из которых могли стать главными.</p>
+
+<div class="reading-entry">
+<span class="reading-label">СВОБОДНОЕ ЧТЕНИЕ</span>
+<a href="/ru/samaya-prekrasnaya-skazka.html" class="story-link">«Самая прекрасная сказка о настоящей любви» →</a>
+</div>
+
+<a class="book-link" href="/ru/oskolki.html">О книге →</a>
+<a class="book-link" data-checkout="oskolki" href="https://buy.stripe.com/bJeaEWdGs91lcWqfgH6Na0b" target="_blank" rel="noopener">Вся книга →</a>
+</div>
 </article>
 
 </div>
 
-<p><a class="story-link" href="/ru/12-pisem.html">12 писем, которые держат →</a></p>
+<p><a class="story-link" href="/ru/12-pisem.html">12 писем, которые держат →</a><br>
+Письма, которые можно читать, когда не хочется говорить.</p>
+<p>Автор этих книг — Виталий Пузырёв, дайвер и путешественник, два с половиной года проживший во Вьетнаме. <a href="/ru/author.html">Об авторе</a></p>
 <a class="library-home-link" href="/ru/">← Destiny Tales</a>
 
 </main>

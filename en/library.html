@@ -20,23 +20,37 @@ fbq('track', 'PageView');
 
 <meta charset="UTF-8">
 
-<title>Library — Destiny Tales</title>
+<title>Library — Books by Vitaly Puziryov | Destiny Tales</title>
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta name="description" content="Books and stories by Vitaly Puziryov. A quiet library of lived experience, memory and consequence.">
+<meta name="description" content="Books by Vitaly Puziryov: “Asia. Women” — short prose and memoir fragments from Southeast Asia, “Fragments of an Unlived Fate”, “12 letters that hold”.">
 
 <link rel="canonical" href="https://destiny-tales.com/en/library.html">
 
 <link rel="stylesheet" href="/assets/css/base.css">
 
-<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/library.html">
+<link rel="alternate" hreflang="ru" href="https://destiny-tales.com/ru/library.html"><link rel="alternate" hreflang="x-default" href="https://destiny-tales.com/en/library.html">
+
 <link rel="alternate" hreflang="en" href="https://destiny-tales.com/en/library.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Library — Destiny Tales">
-<meta property="og:description" content="Books and stories by Vitaly Puziryov.">
+<meta property="og:title" content="Library — Books by Vitaly Puziryov | Destiny Tales">
+<meta property="og:description" content="Books by Vitaly Puziryov: “Asia. Women” — short prose and memoir fragments from Southeast Asia, “Fragments of an Unlived Fate”, “12 letters that hold”.">
 <meta property="og:url" content="https://destiny-tales.com/en/library.html">
 <meta property="og:image" content="https://destiny-tales.com/assets/img/og/threshold_shadow_passage-og.jpg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDV7LF2B6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDV7LF2B6E');
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a'); if(!a || !a.href) return;
+    if (a.href.indexOf('buy.stripe.com') !== -1) gtag('event','begin_checkout',{link_url:a.href});
+    else if (/\.pdf($|\?)/i.test(a.href)) gtag('event','file_download',{link_url:a.href});
+  });
+</script>
 </head>
 
 <body>
@@ -76,8 +90,8 @@ alt="Fragments of an Unlived Fate">
 <h2>Fragments of an Unlived Fate</h2>
 
 <p class="book-summary">
-Three stories about moments when nothing seemed to break —
-and yet life quietly turned somewhere else.
+Three stories about three relationships, each of which could have become the main one in a life.
+One of them lies here in full, free to read in Russian.
 </p>
 
 <a
@@ -108,8 +122,8 @@ alt="Asia. Women">
 <h2>Asia. Women</h2>
 
 <p class="book-summary">
-Stories about Asia, women, movement and the strange freedom
-that appears when the familiar world is left behind.
+Short prose and memoir fragments from Southeast Asia: closeness, loneliness, gratitude,
+and the life one could once have stayed in. The book is open in full in Russian and Vietnamese.
 </p>
 
 <a
@@ -120,14 +134,16 @@ target="_blank"
 rel="noopener">
 The complete book →
 </a>
-
+<p class="book-summary"><a href="/ru/asia-women.html">Читать по-русски — бесплатно</a> · <a href="/vn/">Đọc tiếng Việt — miễn phí</a></p>
 </div>
 
 </article>
 
 </section>
 
-<p><a class="story-link" href="/en/12-letters.html">12 letters that hold →</a></p>
+<p><a class="story-link" href="/en/12-letters.html">12 letters that hold →</a><br>
+Letters to read when you do not want to talk.</p>
+<p>These books are by Vitaly Puziryov, a diver and traveller who lived in Vietnam for two and a half years. <a href="/en/author.html">About the author</a></p>
 <a class="library-home-link" href="/en/">
 ← Back to Destiny Tales
 </a>
@@ -142,5 +158,6 @@ The complete book →
 
 <script src="/assets/js/main.js" defer></script>
 
+<script>document.querySelectorAll('[data-lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('dt_lang',a.dataset.lang)}catch(_){}})});</script>
 </body>
 </html>
